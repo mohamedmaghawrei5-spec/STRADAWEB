@@ -1,0 +1,8 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  <rect x="0" y="0" width="2" height="630" fill="#DA0600" opacity="0.6"/>
+  <text x="100" y="280" font-family="serif" font-weight="300" font-size="120" fill="#F5F5F5" letter-spacing="-2">STRADA</text>
+  <text x="100" y="340" font-family="sans-serif" font-weight="300" font-size="24" fill="#DA0600" letter-spacing="8">PREMIUM CREATIVE HOUSE</text>
+  <text x="100" y="390" font-family="sans-serif" font-weight="300" font-size="18" fill="#3A3A3A" letter-spacing="4">NEW CAIRO, EGYPT</text>
+  <text x="100" y="520" font-family="sans-serif" font-weight="300" font-size="16" fill="#3A3A3A" letter-spacing="4">PRODUCTION · MUSIC · CONTENT · COMMUNITY</text>
+</svg>
